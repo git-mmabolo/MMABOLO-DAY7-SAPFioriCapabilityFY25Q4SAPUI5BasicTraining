@@ -1,0 +1,28 @@
+<mvc:View controllerName="sapips.training.odata.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+
+    <Table id="productsTable" items="{ path: '/Products', sorter: {path:'ProductName'}}">
+        <headerToolbar>
+            <Toolbar id="headToolbar">
+                <Title id="headTitle" text="Northwind Products"/>
+            </Toolbar>
+        </headerToolbar>
+        <columns>
+            <Column id="colProduct"><Text id="textProduct" text="Products Name"/></Column>
+            <Column id="colSupplier"><Text id="textSupplier" text="Supplier ID"/></Column>    
+            <Column id="colPrice"><Text id="textPrice" text="Price"/></Column>        
+        </columns>
+            <items>
+                <ColumnListItem id="colListItem">
+                    <cells>
+                    <Text id="productName" text="{ProductName}"/>
+                    <Text id="supplierId" text="{SupplierID}"/>
+                    <Text id="priceId" text="{UnitPrice}"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+    </Table>
+    </Page>
+</mvc:View>
